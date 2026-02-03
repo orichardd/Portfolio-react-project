@@ -1,0 +1,13 @@
+.miniLogo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: white;
+    width: 60px;
+    height: 60px;
+
+}
+.miniLogo > img{
+    height: 50px;
+}
